@@ -1,0 +1,67 @@
+.section-padding {
+  padding: 6rem 0;
+}
+
+.section-header {
+  max-width: 800px;
+  margin: 0 auto 4rem;
+}
+
+.title-md {
+  font-size: clamp(2rem, 3vw, 2.5rem);
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-size: 1.125rem;
+  color: var(--text-muted);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.problem-card {
+  padding: 2.5rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border-top: 2px solid transparent;
+  transition: all var(--transition-normal);
+}
+
+.problem-card:hover {
+  border-top-color: #ef4444; /* Red color for warning/danger */
+}
+
+.icon-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  margin-bottom: 1.5rem;
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.2); /* Red glow */
+}
+
+.card-title {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: var(--text-main);
+}
+
+.card-desc {
+  font-size: 1rem;
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.text-accent { color: var(--accent); }
+.text-primary { color: var(--primary); }
+.text-white { color: #fff; }
+.text-danger { color: #ef4444; }
