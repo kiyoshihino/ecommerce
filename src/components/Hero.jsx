@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
 import './Hero.css';
+import heroMockup from '../assets/hero-mockup.png';
 
 const Hero = () => {
   return (
@@ -35,19 +36,8 @@ const Hero = () => {
         </div>
 
         <div className="hero-visual delay-300 animate-fade-in relative z-10">
-          <div className="mockup-placeholder glass-card">
-            {/* CSS placeholder for an impressive abstract tech visual */}
-            <div className="dashboard-skeleton">
-              <div className="skel-header"></div>
-              <div className="skel-body">
-                <div className="skel-sidebar"></div>
-                <div className="skel-main">
-                  <div className="skel-card bg-pulse"></div>
-                  <div className="skel-card bg-pulse delay-100"></div>
-                  <div className="skel-card bg-pulse delay-200"></div>
-                </div>
-              </div>
-            </div>
+          <div className="mockup-img-container">
+            <img src={heroMockup} alt="Loja online ultra moderna em várias telas" className="hero-mockup-img" />
           </div>
         </div>
       </div>

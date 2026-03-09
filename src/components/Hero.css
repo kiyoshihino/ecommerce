@@ -88,56 +88,27 @@
   margin: 0;
 }
 
-/* Mockup Skeleton Visual */
-.mockup-placeholder {
+/* Hero Mockup Image */
+.mockup-img-container {
   width: 100%;
-  aspect-ratio: 16/10;
-  padding: 1rem;
-  transform: perspective(1000px) rotateY(-15deg) rotateX(5deg);
-  box-shadow: -20px 20px 50px rgba(0,0,0,0.5);
-  border: 1px solid rgba(255,255,255,0.05);
-  background: linear-gradient(135deg, rgba(15,23,42,0.9), rgba(2,6,23,0.9));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
 }
 
-.dashboard-skeleton {
-  width: 100%; height: 100%;
-  display: flex; flex-direction: column; gap: 1rem;
+.hero-mockup-img {
+  width: 100%;
+  max-width: 650px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.4));
+  animation: floatMockup 6s ease-in-out infinite alternate;
 }
 
-.skel-header {
-  height: 10%; width: 100%;
-  background: rgba(255,255,255,0.05);
-  border-radius: var(--radius-sm);
-}
-
-.skel-body {
-  flex: 1; display: flex; gap: 1rem;
-}
-
-.skel-sidebar {
-  width: 25%; height: 100%;
-  background: rgba(255,255,255,0.05);
-  border-radius: var(--radius-sm);
-}
-
-.skel-main {
-  flex: 1; display: flex; flex-direction: column; gap: 1rem;
-}
-
-.skel-card {
-  flex: 1;
-  background: rgba(255,255,255,0.05);
-  border-radius: var(--radius-sm);
-}
-
-@keyframes bgPulse {
-  0% { background: rgba(255,255,255,0.03); }
-  50% { background: rgba(59,130,246,0.1); }
-  100% { background: rgba(255,255,255,0.03); }
-}
-
-.bg-pulse {
-  animation: bgPulse 3s infinite;
+@keyframes floatMockup {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-15px); }
 }
 
 @media (max-width: 992px) {
@@ -154,9 +125,8 @@
     align-items: center;
   }
   
-  .mockup-placeholder {
-    transform: none;
-    max-width: 600px;
+  .hero-mockup-img {
+    max-width: 500px;
     margin: 0 auto;
   }
 }
